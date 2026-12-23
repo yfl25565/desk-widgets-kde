@@ -1,5 +1,7 @@
 # KDE 桌面組件
 
+> **已經搬到 [desk-widgets](https://github.com/yfl25565/desk-widgets/tree/main/kde)**，和其他組件、其他桌面的版本放在一起。這個 repo 不再更新。
+
 KDE Plasma 6 的深色桌面組件，從我的 Cinnamon 桌面小工具移植過來，一個 repo 裡有 8 個：
 
 | 組件 | 名稱 | 內容 |
